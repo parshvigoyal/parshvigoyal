@@ -96,10 +96,6 @@
 
 <img src="./assets/telemetry.svg" width="100%" alt="GitHub stats: contributions over the last year as a waveform, streaks, repositories and top languages. Redrawn every six hours." />
 
-<p align="center">
-  <img height="180" src="https://streak-stats.demolab.com?user=parshvigoyal&background=04050C&border=2A2F57&stroke=2A2F57&ring=B49BFF&fire=7AF0D2&currStreakNum=EEF0FF&sideNums=EEF0FF&currStreakLabel=B49BFF&sideLabels=9BA1C4&dates=9BA1C4" alt="Contribution streak" />
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parshvigoyal/parshvigoyal/output/comet-dark.svg" />
   <img width="100%" src="https://raw.githubusercontent.com/parshvigoyal/parshvigoyal/output/comet.svg" alt="A comet travelling across my contribution graph and eating the stars." />
