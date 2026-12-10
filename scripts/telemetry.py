@@ -114,7 +114,7 @@ def draw(u):
 
     # readouts
     reads = [(f"{cal['totalContributions']:,}", "contributions, last 12 months"), (str(repos["totalCount"]), "public repositories"),
-             (f"{cur} d", f"current streak, best {longest} d"), (str(u["pullRequests"]["totalCount"]), "pull requests opened")]
+             (f"{cur} d", f"current streak, best {longest} d"), (str(stars_), "stars across my repos")]
     for i, (big, small) in enumerate(reads):
         x, y = 40 + (i % 2) * 170, 92 + (i // 2) * 104
         body += text(big, 40, x, y, PAPER, "display")
