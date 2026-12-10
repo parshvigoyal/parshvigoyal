@@ -1,0 +1,70 @@
+name: keep-demos-awake
+
+# Streamlit Community Cloud puts apps to sleep after 12 hours without a visitor.
+# A plain HTTP ping does not count as a visit, so this opens each demo in a
+# headless browser and presses the wake-up button if the app is asleep.
+# Free: GitHub Actions minutes are unlimited on public repositories.
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: keep-demos-awake
+  cancel-in-progress: true
+
+jobs:
+  wake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Playwright
+        run: |
+          pip install "playwright==1.*"
+          python -m playwright install --with-deps chromium
+
+      - name: Visit each demo and wake it if asleep
+        run: |
+          python - <<'PY'
+          import asyncio
+          from playwright.async_api import async_playwright
+
+          APPS = [
+              "https://solariq-pro.streamlit.app/",
+              "https://concierge-engine.streamlit.app/",
+          ]
+
+          async def visit(browser, url):
+              page = await browser.new_page()
+              try:
+                  await page.goto(url, wait_until="domcontentloaded", timeout=90_000)
+                  await page.wait_for_timeout(8_000)
+                  button = page.get_by_role("button", name="Yes, get this app back up!")
+                  if await button.count() > 0:
+                      print(f"WAKE  {url}")
+                      await button.first.click()
+                      await page.wait_for_timeout(90_000)
+                  else:
+                      print(f"OK    {url}")
+                      await page.wait_for_timeout(20_000)
+              except Exception as e:
+                  print(f"ERROR {url}: {e}")
+              finally:
+                  await page.close()
+
+          async def main():
+              async with async_playwright() as p:
+                  browser = await p.chromium.launch()
+                  await asyncio.gather(*(visit(browser, u) for u in APPS))
+                  await browser.close()
+
+          asyncio.run(main())
+          PY
