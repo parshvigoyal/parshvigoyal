@@ -5,7 +5,7 @@
 -->
 
 <a href="https://parshvigoyal.github.io/parshvi-portfolio/">
-  <img src="./assets/hero.svg" width="100%" alt="Hi there, I'm Parshvi Goyal. AI/ML Engineer and Founding Developer at Qord. Core Team and Forward Deployed Engineer at Curling AI, AI Intern at AICTE IDEA Lab. B.Tech CSE (AI/ML) at LNCT Bhopal, class of 2027. Open to AI/ML fresher roles." />
+  <img src="./assets/hero.svg" width="100%" alt="Hi there, I'm Parshvi Goyal. AI/ML Engineer and Founding Developer at Qord. Core Team and Forward Deployed Engineer at Curling AI Solutions, AI Intern at AICTE IDEA Lab. B.Tech CSE (AI/ML) at LNCT Bhopal, class of 2027. Open to AI/ML fresher roles." />
 </a>
 
 <p align="center">
