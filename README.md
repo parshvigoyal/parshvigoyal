@@ -53,7 +53,7 @@
   <tr>
     <td><b>AI / ML</b></td>
     <td><img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn&theme=dark" alt="PyTorch, OpenCV, scikit-learn" />
-      <br /><img src="https://img.shields.io/badge/Segment%20Anything-04050c?style=flat-square&labelColor=04050c&color=181b36" alt="Segment Anything" /> <img src="https://img.shields.io/badge/NumPy-181b36?style=flat-square&logo=numpy&logoColor=7af0d2" alt="NumPy" /> <img src="https://img.shields.io/badge/Pandas-181b36?style=flat-square&logo=pandas&logoColor=b49bff" alt="Pandas" /></td>
+      <br /><img src="https://img.shields.io/badge/Segment%20Anything-181b36?style=flat-square" alt="Segment Anything" /> <img src="https://img.shields.io/badge/NumPy-181b36?style=flat-square&logo=numpy&logoColor=7af0d2" alt="NumPy" /> <img src="https://img.shields.io/badge/Pandas-181b36?style=flat-square&logo=pandas&logoColor=b49bff" alt="Pandas" /></td>
   </tr>
   <tr>
     <td><b>GenAI</b></td>
