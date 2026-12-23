@@ -5,7 +5,7 @@
 -->
 
 <a href="https://parshvigoyal.github.io/parshvi-portfolio/">
-  <img src="./assets/hero.svg" width="100%" alt="Hi there, I'm Parshvi Goyal. AI/ML Engineer and Founding Developer at Qord. Core Team and Forward Deployed Engineer at Curling AI Solutions, AI Intern at AICTE IDEA Lab. B.Tech CSE (AI/ML) at LNCT Bhopal, class of 2027. Open to AI/ML fresher roles." />
+  <img src="./assets/hero.svg" width="100%" alt="Hi there, I'm Parshvi Goyal. AI/ML Engineer and Founding Developer at Qord. Core Team and Forward Deployed Engineer at Curling AI Solutions, former AI Intern at AICTE IDEA Lab. B.Tech CSE (AI/ML) at LNCT Bhopal, class of 2027. Open to AI/ML fresher roles." />
 </a>
 
 <p align="center">
@@ -27,7 +27,7 @@
 - 👩‍💻 **AI/ML engineer** and B.Tech CSE (AI/ML) student at **LNCT Bhopal**, class of 2027 (CGPA 8.64)
 - 🏗️ **Founding Developer at [Qord](https://qord.in)**, a B2B SaaS for homestay hosts: bookings, payments, a guest portal and a WhatsApp concierge
 - 🤝 **Core team & Forward Deployed Engineer at Curling AI Solutions**
-- 🔬 **AI Intern at AICTE IDEA Lab**, Bhopal, where I built SolarIQ for rooftop solar assessment
+- 🔬 **Former AI Intern at AICTE IDEA Lab**, Bhopal, where I built SolarIQ for rooftop solar assessment
 - 🧪 I like shipping things that are tested: 517 test cases and 37 regression tests at Qord so far
 - 🌱 Open-source: GirlScript Summer of Code 2025 Tech Contributor
 - 💬 Ask me about computer vision, LLM tool calling, or building SaaS on Next.js + Supabase
