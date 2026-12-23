@@ -93,7 +93,7 @@ def hero():
     body += text("Hi there, I'm", 16, x, 92, AURORA, "mono", tracking=0.02)
     body += text("Parshvi Goyal", 108, x - 4, 196, PAPER, "display", tracking=-0.025)
     body += text("AI/ML Engineer  |  Founding Developer @ Qord", 27, x, 250, PAPER, "body")
-    body += text("Core Team & Forward Deployed Engineer @ Curling AI  |  AI Intern @ AICTE IDEA Lab", 18, x, 288, MUTED, "body")
+    body += text("Core Team & Forward Deployed Engineer @ Curling AI  |  Former AI Intern @ AICTE IDEA Lab", 18, x, 288, MUTED, "body")
     body += text("B.Tech CSE (AI/ML) @ LNCT Bhopal, class of 2027", 15, x, 352, MUTED, "mono")
     # status pill
     pill = "Open to AI/ML fresher roles"
@@ -111,7 +111,7 @@ def hero():
         + ".beamp{animation:beam 3s ease-in-out infinite}@keyframes beam{50%{opacity:.18}}"
         + ".shoot{opacity:0;animation:shoot 11s linear infinite}@keyframes shoot{0%,78%{opacity:0;transform:translate(0,0)}80%{opacity:1}88%{opacity:0;transform:translate(-300px,100px)}100%{opacity:0}}"
     )
-    return svg(W, H, body, "Hi there, I'm Parshvi Goyal. AI/ML Engineer and Founding Developer at Qord. Core Team and Forward Deployed Engineer at Curling AI, AI Intern at AICTE IDEA Lab. B.Tech CSE (AI/ML) at LNCT Bhopal, class of 2027. Open to AI/ML fresher roles.", css, defs)
+    return svg(W, H, body, "Hi there, I'm Parshvi Goyal. AI/ML Engineer and Founding Developer at Qord. Core Team and Forward Deployed Engineer at Curling AI, former AI Intern at AICTE IDEA Lab. B.Tech CSE (AI/ML) at LNCT Bhopal, class of 2027. Open to AI/ML fresher roles.", css, defs)
 
 
 # ─────────────────────────────── highlights ───────────────────────────
